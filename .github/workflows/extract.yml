@@ -1,0 +1,4 @@
+name: Extract upload
+on: push
+permissions: {contents: write}
+jobs: {extract: {runs-on: ubuntu-latest, steps: [{uses: actions/checkout@v4}, {run: 'unzip -l retail-pulse-bangladesh-upload.zip; mkdir -p /tmp/x; unzip -o retail-pulse-bangladesh-upload.zip -d /tmp/x; rm retail-pulse-bangladesh-upload.zip; count=$(find /tmp/x -mindepth 1 -maxdepth 1 | wc -l); only=$(find /tmp/x -mindepth 1 -maxdepth 1); if [ "$count" -eq 1 ] && [ -d "$only" ]; then cp -a "$only"/. .; else cp -a /tmp/x/. .; fi; rm -f .github/workflows/extract.yml; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"; git add -A; git commit -m "Add Retail Pulse Bangladesh source"; git push'}]}}
