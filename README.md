@@ -19,6 +19,12 @@ Panel** and staff to the **Sales Panel**, where billing starts immediately.
 [Watch the Retail Pulse ad video](Retail-Pulse-Bangladesh-Ad-Motion.mp4)
 
 
+
+https://github.com/user-attachments/assets/a15e9e5a-b7f3-4670-8723-9a054e57dd4c
+
+
+
+
 ---
 
 ## Download & install
