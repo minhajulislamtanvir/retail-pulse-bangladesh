@@ -1,0 +1,19 @@
+# Local business data — never commit
+retail-pulse.db
+retail-pulse.db-*
+*.db
+*.db.bak
+OWNER-RECOVERY-KEY.txt
+retail-pulse.log
+backups/
+
+# Built binaries (installer is published via GitHub Releases)
+RetailPulse.exe
+RetailPulse-Setup.exe
+installer/assets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

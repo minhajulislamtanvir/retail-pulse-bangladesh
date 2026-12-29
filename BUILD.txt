@@ -1,0 +1,8 @@
+Go 1.23+ (pure Go, no C compiler needed)
+App:       GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-H windowsgui -s -w" -o RetailPulse.exe .
+Installer: copy RetailPulse.exe + RetailPulse.ico to installer/assets/, then in installer/:
+           GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -ldflags="-H windowsgui -s -w" -o ../RetailPulse-Setup.exe .
+Icon resource: rsrc -ico RetailPulse.ico -o rsrc_windows_amd64.syso (also in installer/)
+UI: ui.html is embedded (go:embed). admin.html/sales.html are the panel sources;
+    ui.html is the single sign-in shell containing both panels.
+Storage: SQLite (modernc.org/sqlite, WAL, synchronous=FULL) retail-pulse.db beside exe.
